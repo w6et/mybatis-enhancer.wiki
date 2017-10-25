@@ -1,6 +1,7 @@
 ### 项目来由：
 1. 表结构变了，java改完，还要改一堆xml映射文件，麻烦！！
 2. jpa是不用改映射文件，但是好多人又hold不住！！
+
 那有没有一种方式，我改了java文件就欧了，不用改xml映射件了？？尤其是项目初期，数据模型、表结构变数比较大，改映射文件要死人的！！
 然后找到了[abel533/Mapper](https://github.com/abel533/Mapper)项目，由表结构有变更时，不用改一堆mapper文件，但是[abel533/Mapper](https://github.com/abel533/Mapper)有个问题，就是复杂sql有点蛋疼：
 ### 有2种方式：
