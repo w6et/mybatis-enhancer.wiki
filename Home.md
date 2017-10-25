@@ -21,7 +21,7 @@
 ```xml
 <sql id="sql_cause">
 	<trim prefix="where" prefixOverrides="and | or">
-		<include refid="base_query_params" />
+		<include refid="<font color=red>base_query_params</font>" />
 	</trim>
 </sql>
 <select id="findByParams" resultMap="BaseResultMap" parameterType="java.util.Map" >
