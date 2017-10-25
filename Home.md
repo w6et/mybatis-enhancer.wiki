@@ -37,7 +37,7 @@
 ```
 注意：abel533/Mapper已经内置了大部分crud的方法，这个mapper.xml文件只是告诉大家怎么扩展，怎么让mybaits的mapper.xml映射文件也用上abel533/Mapper的利器
 
-大家可能比较好奇？？ <font color=red>base_query_params</font>、base_query_params、<font color=red>select_column_list</font>、sql_cause、sql_restraint从哪儿来的，这个就是扩展了mybatis，动态生成的，内置的变量还有：
+大家可能比较好奇？？ <font color="red">base_query_params</font>、<font color="red">select_column_list</font>、 <font color="red">sql_cause</font>、 <font color="red">sql_restraint</font>从哪儿来的，这个就是扩展了mybatis，动态生成的，内置的变量还有：
 ```xml
 ####resultMap
 	<resultMap id="BaseResultMap" type="com.yao.heart.common.domain.Application">
