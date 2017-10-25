@@ -11,6 +11,12 @@
 有没有什么好的方式，两者结合一下呢，xml映射文件也可以include到“动态”生成的配置呢？？
 由上：
 改了一下mybatis的源码，原理就是mybatis在加载xml映射文件时，把[abel533/Mapper](https://github.com/abel533/Mapper)动态生成的东西作为“变量”注入进去，让映射文件能include到
+
+### 怎么用：
+1. 配置参考[abel533/Mapper](https://github.com/abel533/Mapper)
+2. mybatis的pom依赖：artifactId由mybatis改成>mybatis-enhancer，最好代码下载写来，jar不在公网的maven仓库上（可自行上传到自家公司的仓库里）
+
+### xml映射文件怎么include？？ 都有哪些变量可以include？？
 话不多说，直接上代码：
 ```xml
 <sql id="sql_cause">
