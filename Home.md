@@ -3,7 +3,7 @@
 2. jpa是不用改映射文件，但是好多人又hold不住！！
 
 那有没有一种方式，我改了java文件就欧了，不用改xml映射件了？？尤其是项目初期，数据模型、表结构变数比较大，改映射文件要死人的！！
-然后找到了[abel533/Mapper](https://github.com/abel533/Mapper)项目，由表结构有变更时，不用改一堆mapper文件，但是[abel533/Mapper](https://github.com/abel533/Mapper)有个问题，就是复杂sql有点蛋疼：
+然后找到了[abel533/Mapper](https://github.com/abel533/Mapper)项目，表结构有变更时，不用改一堆mapper文件，但是[abel533/Mapper](https://github.com/abel533/Mapper)有个问题，就是简单的crud提供了，复杂sql咋玩？？
 ### 有2种方式：
 * 基于[abel533/Mapper](https://github.com/abel533/Mapper)扩展Mapper接口，开源项目你懂得，文档一般，大家不一定玩的转；
 * 基于原生Mybatis，写自己的mapper.xml，问题就来了，本来是想用abel533/Mapper来省掉在mapper.xml一堆字段配置的，这不是又回老路子了么？？
